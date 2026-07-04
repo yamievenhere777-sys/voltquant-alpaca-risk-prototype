@@ -1,0 +1,7 @@
+alpaca-trade-api
+gspread
+numpy
+oauth2client
+pandas
+scipy
+yfinance
